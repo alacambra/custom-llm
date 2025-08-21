@@ -1,0 +1,1 @@
+ollama create {LLM_NAME} -f {MODEL_FILE}
